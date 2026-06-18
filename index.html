@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cooksy — The kitchen that thinks, so you don't have to.</title>
+  <meta name="description" content="Cooksy tracks your kitchen, suggests what to cook, and reminds you before things expire — so dinner stops being a daily decision." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,700&family=Manrope:wght@200;400;600;800&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ── NAV ────────────────────────────────────────────────────────── -->
+<nav id="nav">
+  <a href="/" class="nav-logo">Cooksy</a>
+  <ul class="nav-links">
+    <li><a href="#how-it-works">How it works</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="#waitlist" class="btn-nav-cta">Join the waitlist</a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="nav-overlay" id="nav-overlay">
+  <button class="nav-overlay-close" id="nav-overlay-close" aria-label="Close menu">&#x2715;</button>
+  <a href="#how-it-works" class="overlay-link">How it works</a>
+  <a href="#features" class="overlay-link">Features</a>
+  <a href="#faq" class="overlay-link">FAQ</a>
+  <a href="#waitlist" class="overlay-link">Join waitlist</a>
+</div>
+
+<!-- ── HERO ───────────────────────────────────────────────────────── -->
+<section id="hero">
+
+  <!-- Floating food items — 26 total, across full viewport -->
+  <div class="hero-food-items" aria-hidden="true">
+    <span class="food-item fi-1"  style="left:8%;top:18%;font-size:32px;--rot:-15deg">🥦</span>
+    <span class="food-item fi-2"  style="left:7%;top:82%;font-size:28px;--rot:10deg">🍋</span>
+    <span class="food-item fi-3"  style="left:3%;top:65%;font-size:34px;--rot:-8deg">🫙</span>
+    <span class="food-item fi-4"  style="left:5%;top:45%;font-size:30px;--rot:20deg">🥕</span>
+    <span class="food-item fi-5"  style="left:42%;top:12%;font-size:36px;--rot:-5deg">🥑</span>
+    <span class="food-item fi-6"  style="left:87%;top:8%;font-size:44px;--rot:12deg">🍅</span>
+    <span class="food-item fi-7"  style="left:88%;top:42%;font-size:32px;--rot:-10deg">🍋</span>
+    <span class="food-item fi-8"  style="left:82%;top:62%;font-size:38px;--rot:8deg">🥦</span>
+    <span class="food-item fi-9"  style="left:91%;top:78%;font-size:30px;--rot:-12deg">🧀</span>
+    <span class="food-item fi-10" style="left:33%;top:88%;font-size:28px;--rot:15deg">🍓</span>
+    <span class="food-item fi-11" style="left:55%;top:90%;font-size:32px;--rot:-6deg">🥐</span>
+    <span class="food-item fi-12" style="left:72%;top:85%;font-size:34px;--rot:10deg">🌽</span>
+    <span class="food-item fi-13" style="left:15%;top:92%;font-size:30px;--rot:-8deg">🍞</span>
+    <span class="food-item fi-14" style="left:65%;top:15%;font-size:28px;--rot:5deg">🥚</span>
+    <span class="food-item fi-15" style="left:78%;top:28%;font-size:26px;--rot:-15deg">🫐</span>
+    <span class="food-item fi-16" style="left:22%;top:75%;font-size:30px;--rot:12deg">🧅</span>
+    <span class="food-item fi-17" style="left:48%;top:78%;font-size:36px;--rot:-8deg">🍊</span>
+    <span class="food-item fi-18" style="left:60%;top:72%;font-size:32px;--rot:15deg">🥬</span>
+    <span class="food-item fi-19" style="left:35%;top:20%;font-size:26px;--rot:-12deg">🫒</span>
+    <span class="food-item fi-20" style="left:18%;top:35%;font-size:34px;--rot:8deg">🌿</span>
+    <!-- Additional 6 items -->
+    <span class="food-item fi-21" style="left:25%;top:30%;font-size:34px;--rot:8deg">🥛</span>
+    <span class="food-item fi-22" style="left:70%;top:55%;font-size:36px;--rot:-12deg">🍌</span>
+    <span class="food-item fi-23" style="left:40%;top:8%;font-size:30px;--rot:5deg">🫙</span>
+    <span class="food-item fi-24" style="left:85%;top:70%;font-size:32px;--rot:-8deg">🍞</span>
+    <span class="food-item fi-25" style="left:15%;top:60%;font-size:38px;--rot:15deg">🥑</span>
+    <span class="food-item fi-26" style="left:58%;top:92%;font-size:28px;--rot:-5deg">🧴</span>
+  </div>
+
+  <div class="hero-inner">
+    <div class="hero-left" id="hero-content">
+
+      <div class="hero-tag" id="hero-tag">
+        <span class="pulse-dot"></span>
+        Beta Phase — Invitation Through Waitlist
+      </div>
+
+      <h1 class="hero-headline" id="hero-headline">
+        <span class="headline-line">
+          <span class="word">The</span><span class="word">&nbsp;kitchen</span><span class="word">&nbsp;that</span><span class="word">&nbsp;thinks,</span>
+        </span>
+        <span class="headline-line headline-line-2">
+          <em><span class="word">so</span><span class="word">&nbsp;you</span><span class="word">&nbsp;don't</span><span class="word">&nbsp;have</span><span class="word">&nbsp;to.</span></em>
+        </span>
+      </h1>
+
+      <p class="hero-subline" id="hero-subline">
+        Cooksy tracks your kitchen, suggests what to cook, and reminds you before things expire — so dinner stops being a daily decision.
+      </p>
+
+      <div class="hero-cta-wrap" id="hero-cta">
+        <a href="#waitlist" class="btn-waitlist">Join the waitlist</a>
+        <div class="hero-social-proof">
+          <span class="proof-dot"></span>
+          Loved by 50+ early users
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Peeping humans strip at bottom of hero -->
+  <div class="peeping-humans" aria-hidden="true">
+
+    <svg class="peep-fig peep-fig-1" viewBox="0 0 80 120" fill="none" xmlns="http://www.w3.org/2000/svg" width="72">
+      <path d="M23 59 Q21 43 40 40 Q59 43 57 59 Q58 73 40 75 Q22 73 23 59Z" stroke="#084734" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M26 45 L22 33 M31 42 L28 30 M36 40 L35 28 M40 39 L40 27 M44 40 L46 28 M49 42 L52 31" stroke="#084734" stroke-width="1.5" stroke-linecap="round"/>
+      <ellipse cx="33" cy="57" rx="1.5" ry="1.2" fill="#084734"/>
+      <ellipse cx="47" cy="57" rx="1.5" ry="1.2" fill="#084734"/>
+      <path d="M34 66 Q40 71 46 66" stroke="#084734" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <path d="M26 70 Q19 88 17 108 Q16 117 23 119" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M23 119 L20 115 M23 119 L23 114 M23 119 L26 115 M23 119 L28 117" stroke="#084734" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M54 70 Q61 86 63 106 Q64 115 57 119" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M57 119 L54 115 M57 119 L57 114 M57 119 L60 115 M57 119 L62 117" stroke="#084734" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+
+    <svg class="peep-fig peep-fig-2" viewBox="0 0 80 120" fill="none" xmlns="http://www.w3.org/2000/svg" width="72">
+      <path d="M22 57 Q20 41 40 38 Q60 41 58 57 Q59 71 40 73 Q21 71 22 57Z" stroke="#084734" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 44 Q40 35 56 44" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M22 49 Q16 58 18 70 Q15 78 19 86" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M25 45 Q19 54 21 66 Q18 74 22 82" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M58 49 Q64 58 62 70 Q65 78 61 86" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M55 45 Q61 54 59 66 Q62 74 58 82" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <ellipse cx="34" cy="55" rx="1.5" ry="1.2" fill="#084734"/>
+      <ellipse cx="46" cy="55" rx="1.5" ry="1.2" fill="#084734"/>
+      <path d="M34 64 Q40 69 46 64" stroke="#084734" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <path d="M26 68 Q20 85 18 105 Q17 115 24 118" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M24 118 L21 114 M24 118 L24 113 M24 118 L27 114 M24 118 L29 116" stroke="#084734" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M54 68 Q60 83 62 103 Q63 113 56 118" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M56 118 L53 114 M56 118 L56 113 M56 118 L59 114 M56 118 L61 116" stroke="#084734" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+
+    <svg class="peep-fig peep-fig-3" viewBox="0 0 80 120" fill="none" xmlns="http://www.w3.org/2000/svg" width="72">
+      <path d="M23 59 Q21 44 40 41 Q59 44 57 59 Q58 73 40 75 Q22 73 23 59Z" stroke="#084734" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="40" cy="30" r="8" stroke="#084734" stroke-width="1.5" fill="none"/>
+      <path d="M34 41 Q36 34 38 30 M46 41 Q44 34 42 30" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <ellipse cx="34" cy="57" rx="1.5" ry="1.2" fill="#084734"/>
+      <ellipse cx="46" cy="57" rx="1.5" ry="1.2" fill="#084734"/>
+      <path d="M34 66 Q40 71 46 66" stroke="#084734" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <path d="M26 70 Q19 88 17 108 Q16 118 23 120" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M23 120 L20 116 M23 120 L23 115 M23 120 L26 116 M23 120 L28 118" stroke="#084734" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M54 70 Q65 60 71 51" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M71 51 L69 46 M71 51 L73 46 M71 51 L75 50 M71 51 L67 47" stroke="#084734" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+
+    <svg class="peep-fig peep-fig-4" viewBox="0 0 80 120" fill="none" xmlns="http://www.w3.org/2000/svg" width="72">
+      <path d="M23 58 Q21 43 40 40 Q59 43 57 58 Q58 72 40 74 Q22 72 23 58Z" stroke="#084734" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M19 52 Q18 44 22 38 Q25 31 29 27 Q33 23 36 22 Q40 21 44 22 Q48 24 52 28 Q56 32 58 38 Q62 45 61 52 Q58 46 54 42 Q50 37 44 35 Q40 34 36 35 Q30 37 26 42 Q22 47 19 52Z" stroke="#084734" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <ellipse cx="34" cy="56" rx="1.5" ry="1.2" fill="#084734"/>
+      <ellipse cx="46" cy="56" rx="1.5" ry="1.2" fill="#084734"/>
+      <path d="M34 65 Q40 70 46 65" stroke="#084734" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <path d="M26 69 Q19 85 17 105 Q16 115 23 118" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M23 118 L20 114 M23 118 L23 113 M23 118 L26 114 M23 118 L28 116" stroke="#084734" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M54 69 Q61 84 63 103 Q64 113 57 118" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M57 118 L54 114 M57 118 L57 113 M57 118 L60 114 M57 118 L62 116" stroke="#084734" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+
+    <svg class="peep-fig peep-fig-5" viewBox="0 0 80 120" fill="none" xmlns="http://www.w3.org/2000/svg" width="72">
+      <path d="M22 57 Q20 42 40 39 Q60 42 58 57 Q59 71 40 73 Q21 71 22 57Z" stroke="#084734" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M22 47 Q40 38 58 47" stroke="#084734" stroke-width="2" stroke-linecap="round" fill="none"/>
+      <path d="M24 44 Q40 36 56 44" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M26 42 Q40 34 54 42" stroke="#084734" stroke-width="1" stroke-linecap="round" fill="none"/>
+      <ellipse cx="34" cy="55" rx="1.5" ry="1.2" fill="#084734"/>
+      <ellipse cx="46" cy="55" rx="1.5" ry="1.2" fill="#084734"/>
+      <path d="M34 64 Q40 69 46 64" stroke="#084734" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <path d="M26 68 Q20 84 18 104 Q17 114 24 117" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M24 117 L21 113 M24 117 L24 112 M24 117 L27 113 M24 117 L29 115" stroke="#084734" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M54 68 Q66 55 68 42" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M68 42 L66 38 M68 42 L70 37 M68 42 L72 41 M68 42 L64 39" stroke="#084734" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+
+    <svg class="peep-fig peep-fig-6" viewBox="0 0 80 120" fill="none" xmlns="http://www.w3.org/2000/svg" width="72">
+      <path d="M22 57 Q20 41 40 38 Q60 41 58 57 Q59 71 40 73 Q21 71 22 57Z" stroke="#084734" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M24 44 Q40 35 56 44" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M22 48 Q14 62 16 82 Q17 94 20 106" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M25 45 Q17 58 18 78 Q19 90 22 102" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M58 48 Q66 62 64 82 Q63 94 60 106" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M55 45 Q63 58 62 78 Q61 90 58 102" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <ellipse cx="34" cy="55" rx="1.5" ry="1.2" fill="#084734"/>
+      <ellipse cx="46" cy="55" rx="1.5" ry="1.2" fill="#084734"/>
+      <path d="M34 64 Q40 69 46 64" stroke="#084734" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <path d="M26 68 Q20 84 18 104 Q17 114 24 117" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M24 117 L21 113 M24 117 L24 112 M24 117 L27 113 M24 117 L29 115" stroke="#084734" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M54 68 Q60 82 62 102 Q63 112 56 117" stroke="#084734" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M56 117 L53 113 M56 117 L56 112 M56 117 L59 113 M56 117 L61 115" stroke="#084734" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+
+  </div>
+
+  <div class="scroll-indicator" aria-hidden="true">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+      <path d="M3 6L8 11L13 6" stroke="rgba(8,71,52,0.4)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ── SLOGAN ─────────────────────────────────────────────────────── -->
+<section id="slogan">
+  <div class="slogan-inner">
+    <p class="slogan-sentence" id="slogan-sentence"></p>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ───────────────────────────────────────────────── -->
+<section id="testimonials">
+  <div class="section-header">
+    <span class="micro-label">Early access</span>
+    <h2 class="section-heading">What early users are saying.</h2>
+    <p class="section-subtext">Hover any face to hear them.</p>
+    <div style="margin-top:28px;">
+      <a href="#waitlist" class="cta-outline-btn">See it yourself <span class="btn-arrow">→</span></a>
+    </div>
+  </div>
+  <div class="testi-stage" id="testi-stage"></div>
+  <div class="testi-nav">
+    <button class="testi-nav-btn" id="testi-prev" aria-label="Previous testimonial">&#8592;</button>
+    <button class="testi-nav-btn" id="testi-next" aria-label="Next testimonial">&#8594;</button>
+  </div>
+  <span class="sec-food sf-1" aria-hidden="true">🍋</span>
+  <span class="sec-food sf-2" aria-hidden="true">🥦</span>
+  <span class="sec-food sf-3" aria-hidden="true">🧀</span>
+  <span class="sec-food sf-4" aria-hidden="true">🥕</span>
+  <span class="sec-food sf-5" aria-hidden="true">🥚</span>
+</section>
+
+<!-- ── PROBLEM / STATS ────────────────────────────────────────────── -->
+<section id="problem">
+  <div class="problem-pin" id="problem-pin">
+    <div class="section-header" style="margin-bottom:0">
+      <span class="micro-label">THE PROBLEM</span>
+      <h2 class="section-heading" id="problem-heading">Your kitchen costs you more than you&nbsp;think.</h2>
+    </div>
+    <div class="problem-cards-stage" id="problem-cards-stage">
+      <div class="stat-card" id="stat-1">
+        <div class="stat-number">$1,400</div>
+        <div class="stat-label">Average household food waste per year in the US</div>
+      </div>
+      <div class="stat-card" id="stat-2">
+        <div class="stat-number">37%</div>
+        <div class="stat-label">Of groceries thrown away before they're eaten</div>
+      </div>
+      <div class="stat-card" id="stat-3">
+        <div class="stat-number">4.5×</div>
+        <div class="stat-label">Average weekly trips to the grocery store</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FIX / QUIETLY ──────────────────────────────────────────────── -->
+<section id="fix-quietly">
+  <div class="fix-quietly-pin" id="fix-quietly-pin">
+    <div class="fq-text-col">
+      <p class="fq-line fq-1" id="fq-line-1">Cooksy is here to fix&nbsp;that.</p>
+      <p class="fq-line fq-2" id="fq-line-2">Quietly.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── HOW IT WORKS ───────────────────────────────────────────────── -->
+<section id="how-it-works">
+  <div class="section-header">
+    <span class="micro-label">HOW IT WORKS</span>
+    <h2 class="section-heading gsap-fade-up">Three steps to a calmer&nbsp;kitchen.</h2>
+    <p class="section-subtext gsap-fade-up">Three steps. That's the whole thing.</p>
+    <div style="margin-top:24px;">
+      <a href="#waitlist" class="cta-outline-btn gsap-fade-up">Your turn <span class="btn-arrow">→</span></a>
+    </div>
+  </div>
+
+  <div class="steps-progress-wrap">
+    <div class="steps-progress-track">
+      <div class="steps-progress-fill" id="steps-progress-fill"></div>
+    </div>
+  </div>
+
+  <div class="steps-grid">
+
+    <div class="step-card step-card-1" id="step-card-0">
+      <div class="step-card-content">
+        <p class="step-numeral">I</p>
+        <h3 class="step-title">Tell Cooksy what's in your&nbsp;kitchen.</h3>
+        <p class="step-body">Type or speak items as you put them away. Cooksy figures out the category and expiry for you. No scanning, no setup, no friction.</p>
+      </div>
+      <div class="ui-showcase glass-card" style="--glow-1:#084734; --glow-2:#CEF17B;">
+        <div class="glow-layer"></div>
+        <div class="ui-img-wrapper">
+          <img src="/images/Phone_UI_7.png" class="ui-img phone-ui" alt="Adding items to Cooksy" style="animation-delay:1.4s;">
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card step-card-2" id="step-card-1">
+      <div class="step-card-content">
+        <p class="step-numeral">II</p>
+        <h3 class="step-title">Cooksy watches your&nbsp;shelf.</h3>
+        <p class="step-body">We track what's expiring, what you've cooked, and what's worth making tonight. The longer you use it, the smarter it gets.</p>
+      </div>
+      <div class="ui-showcase glass-card" style="--glow-1:#AADD66; --glow-2:#CEF17B;">
+        <div class="glow-layer"></div>
+        <div class="ui-img-wrapper">
+          <img src="/images/Block_UI_1.jpg" class="ui-img block-ui" alt="Cooksy pantry tracking" style="animation-delay:0.5s;">
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card step-card-3" id="step-card-2">
+      <div class="step-card-content">
+        <p class="step-numeral">III</p>
+        <h3 class="step-title">You cook. Cooksy&nbsp;adjusts.</h3>
+        <p class="step-body">Skip a recipe, swap an ingredient, log a meal — Cooksy learns from all of it. Your kitchen, on rails.</p>
+      </div>
+      <div class="ui-showcase glass-card" style="--glow-1:#CEF17B; --glow-2:#AADD66;">
+        <div class="glow-layer"></div>
+        <div class="ui-img-wrapper">
+          <img src="/images/Phone_UI_1.png" class="ui-img phone-ui" alt="Logging a meal in Cooksy" style="animation-delay:0s;">
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <span class="sec-food hiw-f1" aria-hidden="true">🍅</span>
+  <span class="sec-food hiw-f2" aria-hidden="true">🫙</span>
+  <span class="sec-food hiw-f3" aria-hidden="true">🌿</span>
+  <span class="sec-food hiw-f4" aria-hidden="true">🍞</span>
+  <span class="sec-food hiw-f5" aria-hidden="true">🫐</span>
+</section>
+
+<!-- ── BENEFITS ───────────────────────────────────────────────────── -->
+<section id="benefits">
+  <div class="section-header">
+    <span class="micro-label">BENEFITS</span>
+    <h2 class="section-heading gsap-fade-up">Two ways Cooksy quietly earns its&nbsp;keep.</h2>
+  </div>
+
+  <div class="benefits-feature" style="max-width:1100px;margin:80px auto;">
+    <div class="benefit-text gsap-slide-left">
+      <span class="benefit-eyebrow">What to cook</span>
+      <h3 class="benefit-heading">Tonight's dinner, decided in&nbsp;seconds.</h3>
+      <p class="benefit-body">Cooksy looks at what's already in your kitchen and suggests meals you can actually make right now. Recipes ranked by how few things you're missing. The fewer "quick trips to the store," the better.</p>
+    </div>
+    <div class="benefit-visual benefit-visual-right">
+      <div class="ui-showcase glass-card" style="--glow-1:#CEF17B; --glow-2:#AADD66;">
+        <div class="glow-layer"></div>
+        <div class="ui-img-wrapper">
+          <img src="/images/Phone_UI_8.png" class="ui-img phone-ui" alt="Recipe suggestions in Cooksy" style="animation-delay:0.2s;">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="benefits-feature reversed" style="max-width:1100px;margin:80px auto;">
+    <div class="benefit-text gsap-slide-right">
+      <span class="benefit-eyebrow">Expiry alerts</span>
+      <h3 class="benefit-heading">Nothing wilts on Cooksy's&nbsp;watch.</h3>
+      <p class="benefit-body">Cooksy gently nudges you when something's about to expire — then suggests recipes that use exactly that item. Tomatoes turn into pasta. Bread becomes croutons. The guilt of forgetting? Gone.</p>
+    </div>
+    <div class="benefit-visual benefit-visual-left">
+      <div class="ui-showcase glass-card" style="--glow-1:#084734; --glow-2:#CEF17B;">
+        <div class="glow-layer"></div>
+        <div class="ui-img-wrapper">
+          <img src="/images/Phone_UI_2.png" class="ui-img phone-ui" alt="Expiry alerts in Cooksy" style="animation-delay:0.6s;">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <span class="sec-food ben-f1" aria-hidden="true">🥑</span>
+  <span class="sec-food ben-f2" aria-hidden="true">🍊</span>
+  <span class="sec-food ben-f3" aria-hidden="true">🌽</span>
+  <span class="sec-food ben-f4" aria-hidden="true">🍓</span>
+</section>
+
+<!-- ── FEATURES ───────────────────────────────────────────────────── -->
+<section id="features">
+
+  <div class="features-intro section-header">
+    <span class="micro-label">FEATURES</span>
+    <h2 class="section-heading features-heading gsap-fade-up">Built from the small ingredients of an everyday&nbsp;kitchen.</h2>
+    <div style="margin-top:24px;margin-bottom:64px;">
+      <a href="#waitlist" class="cta-outline-btn">Check it out <span class="btn-arrow">→</span></a>
+    </div>
+  </div>
+
+  <div class="feature-panel" id="feature-panel-0">
+    <div class="feature-panel-left">
+      <div class="feature-accent-line" style="background:#CEF17B"></div>
+      <h3 class="feature-panel-heading">Meal Memory &amp; Calories</h3>
+      <p class="feature-panel-body">A quiet log of everything you've cooked and eaten. The longer you use it, the smarter it gets — learning your household, your rhythms, your preferences.</p>
+    </div>
+    <div class="feature-panel-right">
+      <div class="ui-showcase glass-card" style="--glow-1:#AADD66; --glow-2:#CEF17B;">
+        <div class="glow-layer"></div>
+        <div class="ui-img-wrapper">
+          <img src="/images/Phone_UI_3.png" class="ui-img phone-ui" alt="Meal memory feature in Cooksy" style="animation-delay:1.2s;">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="feature-panel" id="feature-panel-1">
+    <div class="feature-panel-left">
+      <div class="feature-accent-line" style="background:#AADD66"></div>
+      <h3 class="feature-panel-heading">Pantry Tracker</h3>
+      <p class="feature-panel-body">Every item, every shelf, every expiry — visible at a glance. Search, filter, organize. Know exactly what you have before you shop.</p>
+    </div>
+    <div class="feature-panel-right">
+      <div class="ui-showcase glass-card" style="--glow-1:#CEF17B; --glow-2:#084734;">
+        <div class="glow-layer"></div>
+        <div class="ui-img-wrapper">
+          <img src="/images/Phone_UI_4.png" class="ui-img phone-ui" alt="Pantry tracker in Cooksy" style="animation-delay:0.4s;">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="feature-panel" id="feature-panel-2">
+    <div class="feature-panel-left">
+      <div class="feature-accent-line" style="background:#084734"></div>
+      <h3 class="feature-panel-heading">Shopping Carts</h3>
+      <p class="feature-panel-body">Multiple lists for different runs. So you never forget the party stuff at the regular store. Cooksy auto-fills based on what's running low.</p>
+    </div>
+    <div class="feature-panel-right">
+      <div class="ui-showcase glass-card" style="--glow-1:#AADD66; --glow-2:#CEF17B;">
+        <div class="glow-layer"></div>
+        <div class="ui-img-wrapper">
+          <img src="/images/Phone_UI_5.png" class="ui-img phone-ui" alt="Shopping carts in Cooksy" style="animation-delay:1.0s;">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="feature-panel" id="feature-panel-3">
+    <div class="feature-panel-left">
+      <div class="feature-accent-line" style="background:#CEF17B"></div>
+      <h3 class="feature-panel-heading">Instant Recipes from Anything</h3>
+      <p class="feature-panel-body">Tell Cooksy what you have. Get recipes built around exactly that. No substitutions, no grocery runs — just dinner with what's already there.</p>
+    </div>
+    <div class="feature-panel-right">
+      <div class="ui-showcase glass-card" style="--glow-1:#CEF17B; --glow-2:#AADD66;">
+        <div class="glow-layer"></div>
+        <div class="ui-img-wrapper">
+          <img src="/images/Phone_UI_6.png" class="ui-img phone-ui" alt="Instant recipes in Cooksy" style="animation-delay:0.8s;">
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ── BRAND TAGLINE ──────────────────────────────────────────────── -->
+<section id="brand-tagline">
+
+  <!-- 12 floating food items at z-index 0 -->
+  <span class="tk-food" style="left:6%;top:15%;font-size:28px;--rot:10deg;animation:food-float-a 4.2s ease-in-out infinite" aria-hidden="true">🍅</span>
+  <span class="tk-food" style="left:90%;top:20%;font-size:32px;--rot:-8deg;animation:food-float-b 5.1s ease-in-out infinite" aria-hidden="true">🥦</span>
+  <span class="tk-food" style="left:12%;top:75%;font-size:26px;--rot:15deg;animation:food-float-c 3.8s ease-in-out infinite" aria-hidden="true">🍋</span>
+  <span class="tk-food" style="left:85%;top:70%;font-size:34px;--rot:-12deg;animation:food-float-a 6.2s ease-in-out infinite" aria-hidden="true">🥑</span>
+  <span class="tk-food" style="left:30%;top:10%;font-size:24px;--rot:5deg;animation:food-float-b 4.7s ease-in-out infinite" aria-hidden="true">🌿</span>
+  <span class="tk-food" style="left:70%;top:85%;font-size:28px;--rot:-6deg;animation:food-float-c 5.5s ease-in-out infinite" aria-hidden="true">🥕</span>
+  <span class="tk-food" style="left:5%;top:50%;font-size:30px;--rot:12deg;animation:food-float-a 3.6s ease-in-out infinite" aria-hidden="true">🧀</span>
+  <span class="tk-food" style="left:92%;top:45%;font-size:26px;--rot:-10deg;animation:food-float-b 7.1s ease-in-out infinite" aria-hidden="true">🍓</span>
+  <span class="tk-food" style="left:45%;top:88%;font-size:32px;--rot:8deg;animation:food-float-c 4.9s ease-in-out infinite" aria-hidden="true">🫙</span>
+  <span class="tk-food" style="left:55%;top:12%;font-size:24px;--rot:-5deg;animation:food-float-a 6.8s ease-in-out infinite" aria-hidden="true">🥚</span>
+  <span class="tk-food" style="left:20%;top:90%;font-size:30px;--rot:14deg;animation:food-float-b 5.3s ease-in-out infinite" aria-hidden="true">🌽</span>
+  <span class="tk-food" style="left:78%;top:8%;font-size:28px;--rot:-9deg;animation:food-float-c 4.1s ease-in-out infinite" aria-hidden="true">🍞</span>
+
+  <div class="brand-tagline-inner">
+    <h2 class="tagline-headline">
+      <span class="tagline-line" id="tagline-line-1">Think kitchen.</span>
+      <span class="tagline-line" id="tagline-line-2">Think Cooksy.</span>
+    </h2>
+  </div>
+</section>
+
+<!-- ── FAQ ────────────────────────────────────────────────────────── -->
+<section id="faq">
+  <div class="section-header">
+    <span class="micro-label">FAQs</span>
+    <h2 class="section-heading gsap-fade-up">Things people ask before&nbsp;joining.</h2>
+    <p class="section-subtext gsap-fade-up">Anything else, write to us — we'll get back faster than you'd expect.</p>
+  </div>
+
+  <div class="faq-list">
+
+    <div class="faq-item gsap-fade-up">
+      <button class="faq-btn" aria-expanded="false">
+        <div class="faq-btn-left">
+          <span class="faq-num">01</span>
+          <span class="faq-question">Is Cooksy free to use?</span>
+        </div>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer" role="region">
+        <div class="faq-answer-inner">Yes — completely free for all beta users right now. As we grow and continue building, we plan to introduce a minimal cost to cover API usage and infrastructure. Early users will always get the best deal. Promise.</div>
+      </div>
+    </div>
+
+    <div class="faq-item gsap-fade-up">
+      <button class="faq-btn" aria-expanded="false">
+        <div class="faq-btn-left">
+          <span class="faq-num">02</span>
+          <span class="faq-question">How do I add items from my kitchen?</span>
+        </div>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer" role="region">
+        <div class="faq-answer-inner">You can add items by typing manually or using voice — just speak as you unpack groceries and Cooksy figures out the category and expiry for you. Coming soon: automatic receipt parsing, barcode scanning, and a few other updates we think you'll love.</div>
+      </div>
+    </div>
+
+    <div class="faq-item gsap-fade-up">
+      <button class="faq-btn" aria-expanded="false">
+        <div class="faq-btn-left">
+          <span class="faq-num">03</span>
+          <span class="faq-question">Do I have to log every meal for the diary to work?</span>
+        </div>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer" role="region">
+        <div class="faq-answer-inner">No weighing, no measuring. You log in handfuls — a handful of rice, a palm of chicken — and Cooksy estimates calories from there. Takes under 2 minutes. Use voice to log on the go. The more you log, the smarter it gets.</div>
+      </div>
+    </div>
+
+    <div class="faq-item gsap-fade-up">
+      <button class="faq-btn" aria-expanded="false">
+        <div class="faq-btn-left">
+          <span class="faq-num">04</span>
+          <span class="faq-question">What if I forget to log a meal?</span>
+        </div>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer" role="region">
+        <div class="faq-answer-inner">No stress. You can always go back and add meals from previous days. The diary supports past-date logging so your history stays accurate even when life gets busy.</div>
+      </div>
+    </div>
+
+    <div class="faq-item gsap-fade-up">
+      <button class="faq-btn" aria-expanded="false">
+        <div class="faq-btn-left">
+          <span class="faq-num">05</span>
+          <span class="faq-question">What if a recipe doesn't work for me?</span>
+        </div>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer" role="region">
+        <div class="faq-answer-inner">Recipes are tailored from your cuisine preferences, dietary needs, and cooking style set during onboarding. If something still misses, Cooksy learns from what you skip and what you cook. Over time it becomes a genuine kitchen partner that knows your taste.</div>
+      </div>
+    </div>
+
+    <div class="faq-item gsap-fade-up">
+      <button class="faq-btn" aria-expanded="false">
+        <div class="faq-btn-left">
+          <span class="faq-num">06</span>
+          <span class="faq-question">When can I actually use it?</span>
+        </div>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer" role="region">
+        <div class="faq-answer-inner">We have 50+ beta users exploring the app right now. We're launching in waves — slow and intentional — and you'll be notified the moment your spot opens. Can't wait? Hit the founder up directly through the contact page.</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── WAITLIST ────────────────────────────────────────────────────── -->
+<section id="waitlist">
+
+  <span class="waitlist-food-motif motif-float-1" style="top:8%;left:18%;transform:rotate(-15deg)" aria-hidden="true">🥦</span>
+  <span class="waitlist-food-motif motif-float-2" style="top:12%;right:18%;transform:rotate(12deg)" aria-hidden="true">🍋</span>
+  <span class="waitlist-food-motif motif-float-3" style="bottom:18%;left:22%;transform:rotate(8deg)" aria-hidden="true">🥕</span>
+  <span class="waitlist-food-motif motif-float-4" style="bottom:10%;right:20%;transform:rotate(-12deg)" aria-hidden="true">🍅</span>
+  <span class="waitlist-food-motif motif-float-5" style="top:50%;left:14%;transform:rotate(5deg)" aria-hidden="true">🍞</span>
+
+  <div class="waitlist-card gsap-fade-up">
+    <p class="waitlist-label">Join the waitlist</p>
+    <h2 class="waitlist-heading">One less thing to figure out tonight.</h2>
+    <p class="waitlist-body">Drop your name and email. When a spot opens up, we'll send you in. Slow and steady — we're growing this kitchen by kitchen.</p>
+
+    <form class="waitlist-form" id="waitlist-form" novalidate>
+      <input type="text"  class="form-input" name="name"  placeholder="Your name"        required autocomplete="name" />
+      <input type="email" class="form-input" name="email" placeholder="you@example.com"  required autocomplete="email" />
+      <button type="submit" class="btn-waitlist-submit btn-full">Save me a spot</button>
+    </form>
+
+    <p class="form-disclaimer">We don't spam. We barely email.</p>
+
+    <div class="hype-line">
+      <span class="hype-dot"></span>
+      <span>450+ kitchens already waiting. Be the next.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ─────────────────────────────────────────────────────── -->
+<footer id="contact">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-name">Cooksy</div>
+      <div class="footer-brand-tagline">Think kitchen. Think Cooksy.</div>
+    </div>
+    <div>
+      <div class="footer-col-title">Product</div>
+      <ul class="footer-col-links">
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Company</div>
+      <ul class="footer-col-links">
+        <li><a href="#waitlist">Join waitlist</a></li>
+        <li><a href="mailto:anandpradyum@gmail.com">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Legal</div>
+      <ul class="footer-col-links">
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/terms.html">Terms</a></li>
+        <li><a href="/cookies.html">Cookies</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">&copy; 2026 Cooksy. All rights reserved.</span>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+
+<!--
+  IMAGE PLACEHOLDER REFERENCE
+  Replace each placeholder div with an <img> tag when ready.
+
+  HOW IT WORKS:
+  data-id="hiw-step-1"    — Step 1 app screenshot
+  data-id="hiw-step-2"    — Step 2 app screenshot
+  data-id="hiw-step-3"    — Step 3 app screenshot
+
+  BENEFITS:
+  data-id="benefit-cook"  — Tonight's Suggestions screen
+  data-id="benefit-expiry"— Expiry Alerts screen
+
+  FEATURES:
+  data-id="feature-1"     — Meal Memory & Calories screen
+  data-id="feature-2"     — Pantry Tracker screen
+  data-id="feature-3"     — Shopping Carts screen
+  data-id="feature-4"     — Instant Recipes screen
+
+  WAITLIST PHONES:
+  data-id="waitlist-phone-1" — Left phone mockup
+  data-id="waitlist-phone-2" — Right phone mockup
+  data-id="waitlist-phone-3" — Far left phone mockup
+
+  All placeholders: 480x360px (section images)
+  Phone placeholders: 200x380px
+
+  To replace any section placeholder:
+  <img src="/images/your-file.png" class="section-img"
+       alt="description"
+       style="width:100%;max-width:480px;height:360px;
+              object-fit:cover;border-radius:24px;
+              box-shadow:0 8px 40px rgba(8,71,52,0.10);">
+
+  To replace any phone placeholder:
+  <img src="/images/phone-screen-1.png"
+       style="width:200px;height:380px;
+              object-fit:contain;border-radius:32px;
+              filter:drop-shadow(0 16px 40px rgba(8,71,52,0.2));">
+-->
+</body>
+</html>

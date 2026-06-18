@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/pradyumanand/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/cf22f788-895f-4661-840c-e52de281dff6/b5b5ec87-ba97-487f-a4f5-106ca97dc400/skills/docx/**)",
+      "Bash(python scripts/office/unpack.py \"/Users/pradyumanand/Downloads/cooksy_architecture.docx\" /tmp/cooksy_unpacked/)",
+      "Bash(python3 scripts/office/unpack.py \"/Users/pradyumanand/Downloads/cooksy_architecture.docx\" /tmp/cooksy_unpacked/)",
+      "Bash(pip3 install *)",
+      "Bash(ls ~/Downloads/ | grep -i cooksy)",
+      "Bash(python3 scripts/office/unpack.py \"/Users/pradyumanand/Downloads/Cooksy_LinkedIn_Playbook.docx\" /tmp/cooksy_unpacked/)",
+      "Bash(pandoc --extract-media /tmp/cooksy_media \"/Users/pradyumanand/Downloads/Cooksy_LinkedIn_Playbook.docx\" -o /tmp/cooksy_content.md)",
+      "Read(//tmp/**)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(zip -r cooksy-site.zip index.html css/ js/ images/ vercel.json)",
+      "Bash(ls /mnt/user-data/uploads/ 2>/dev/null || echo \"No uploads dir\")",
+      "Bash(find /mnt -name \"*.svg\" -o -name \"*.jpg\" 2>/dev/null | head -20; find /tmp -name \"Phone_UI*\" -o -name \"Block_UI*\" 2>/dev/null | head -20; find ~/Downloads -name \"Phone_UI*\" -o -name \"Block_UI*\" 2>/dev/null | head -20)",
+      "Bash(ls /mnt/)",
+      "Read(//private/var/folders/**)"
+    ]
+  }
+}

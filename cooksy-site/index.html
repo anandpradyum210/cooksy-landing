@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cooksy — The kitchen that thinks, so you don't have to.</title>
+  <meta name="description" content="Cooksy tracks your kitchen, suggests what to cook, and reminds you before things go bad — so dinner stops being a daily decision." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Manrope:wght@200;400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════════
+     NAV
+     ══════════════════════════════════════════════════════════ -->
+<nav id="nav">
+  <a href="/" class="nav-logo">Cooksy</a>
+  <ul class="nav-links">
+    <li><a href="#how-it-works">How it works</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="#waitlist" class="btn-primary">Join the waitlist</a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile overlay -->
+<div class="nav-overlay" id="nav-overlay">
+  <a href="#how-it-works" class="overlay-link">How it works</a>
+  <a href="#benefits" class="overlay-link">Benefits</a>
+  <a href="#features" class="overlay-link">Features</a>
+  <a href="#contact" class="overlay-link">Contact</a>
+  <a href="#waitlist" class="btn-primary btn-lg" style="margin-top:16px">Join the waitlist</a>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════
+     SECTION 1 — HERO
+     ══════════════════════════════════════════════════════════ -->
+<section id="hero">
+  <div id="hero-content">
+    <div class="hero-tag" id="hero-tag">
+      <span class="pulse-dot"></span>
+      Beta version — invitation through waitlist
+    </div>
+
+    <h1 class="hero-headline" id="hero-headline">
+      <span class="headline-line">
+        <span class="word">The</span>
+        <span class="word"> kitchen</span>
+        <span class="word"> that</span>
+        <span class="word"> thinks,</span>
+      </span>
+      <span class="headline-line">
+        <span class="word">so</span>
+        <span class="word"> you</span>
+        <span class="word"> don't</span>
+        <span class="word"> have</span>
+        <span class="word"> to.</span>
+      </span>
+    </h1>
+
+    <p class="hero-subline" id="hero-subline">
+      Cooksy tracks your kitchen, suggests what to cook, and reminds you before things go bad — so dinner stops being a daily decision.
+    </p>
+
+    <div class="hero-cta-wrap" id="hero-cta">
+      <a href="#waitlist" class="btn-primary btn-lg">Join the waitlist</a>
+      <p class="hero-social-proof">Loved by 50+ early users.</p>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+    <div class="scroll-chevron"></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     SECTION 2 — SLOGAN
+     ══════════════════════════════════════════════════════════ -->
+<section id="slogan">
+  <div class="slogan-blobs" aria-hidden="true">
+    <div class="slogan-blob slogan-blob-1"></div>
+    <div class="slogan-blob slogan-blob-2"></div>
+    <div class="slogan-blob slogan-blob-3"></div>
+  </div>
+  <div class="slogan-inner">
+    <p class="slogan-sentence">
+      <span class="slogan-phrase" style="--phrase-delay:0s">Cooksy lives quietly in your kitchen —</span>
+      <span class="slogan-phrase" style="--phrase-delay:0.2s"> remembering what you have,</span>
+      <span class="slogan-phrase" style="--phrase-delay:0.4s"> what's expiring,</span>
+      <span class="slogan-phrase" style="--phrase-delay:0.6s"> and what you might cook tonight.</span>
+    </p>
+    <!-- Roma SVG — sleepy tomato -->
+    <svg class="roma-svg" viewBox="0 0 80 90" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Roma the sleepy tomato">
+      <!-- stem -->
+      <path d="M40 12 Q44 4 50 6" stroke="#5A8A3A" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      <path d="M40 12 Q36 4 30 7" stroke="#5A8A3A" stroke-width="2" stroke-linecap="round" fill="none"/>
+      <!-- leaves -->
+      <path d="M38 14 Q32 8 28 14 Q34 16 38 14Z" fill="#7BAE5C"/>
+      <path d="M42 14 Q48 8 52 14 Q46 16 42 14Z" fill="#7BAE5C"/>
+      <!-- body -->
+      <ellipse cx="40" cy="52" rx="28" ry="26" fill="#E85D4F"/>
+      <ellipse cx="40" cy="52" rx="26" ry="24" fill="#EE7060"/>
+      <!-- shine -->
+      <ellipse cx="32" cy="40" rx="5" ry="3.5" fill="rgba(255,255,255,0.3)" transform="rotate(-20 32 40)"/>
+      <!-- sleepy eyes -->
+      <path d="M31 52 Q34 49 37 52" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round" fill="none"/>
+      <path d="M43 52 Q46 49 49 52" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round" fill="none"/>
+      <!-- tiny smile -->
+      <path d="M36 60 Q40 63 44 60" stroke="#1A1A1A" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     SECTION 3 — TESTIMONIALS
+     ══════════════════════════════════════════════════════════ -->
+<section id="testimonials">
+  <div class="testimonials-header fade-up">
+    <h2 class="section-heading">What early users are saying.</h2>
+    <p class="testimonials-hint">Hover any face to hear them.</p>
+  </div>
+  <div class="testimonials-field" id="testimonials-field">
+    <!-- Avatars are injected by JS -->
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     SECTION 4 — PROBLEM (scroll-driven)
+     ══════════════════════════════════════════════════════════ -->
+<section id="problem">
+  <div class="problem-sticky" id="problem-sticky">
+
+    <p class="problem-heading" id="problem-heading">
+      Your kitchen costs you more than you think.
+    </p>
+
+    <div class="problem-cards" id="problem-cards">
+      <div class="stat-card" id="stat-1">
+        <div class="stat-number">$1,400</div>
+        <div class="stat-label">Average American household food waste per year</div>
+      </div>
+      <div class="stat-card" id="stat-2">
+        <div class="stat-number">37%</div>
+        <div class="stat-label">Of groceries thrown away before they're eaten</div>
+      </div>
+      <div class="stat-card" id="stat-3">
+        <div class="stat-number">4.5×</div>
+        <div class="stat-label">Average weekly trips to the grocery store</div>
+      </div>
+    </div>
+
+    <div class="fix-text" id="fix-text">
+      <span class="cooksy-word" id="cooksy-word">Cooksy</span>
+      <span class="rest-words" id="rest-words"> is here to fix that.</span>
+    </div>
+
+    <div class="quietly-stage" id="quietly-stage">
+      <div class="quietly-big">Quietly.</div>
+      <p class="quietly-caption">(That's the whole product, really.)</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     SECTION 5 — HOW IT WORKS
+     ══════════════════════════════════════════════════════════ -->
+<section id="how-it-works">
+  <div class="section-header">
+    <span class="eyebrow">How it works</span>
+    <h2 class="section-heading fade-up">Three steps. That's the whole thing.</h2>
+    <p class="section-subtext fade-up delay-1">
+      Cooksy isn't a productivity tool. It's quieter than that — a kitchen that quietly remembers, suggests, and learns.
+    </p>
+  </div>
+
+  <div class="steps-grid" style="max-width:1100px;margin:0 auto;">
+    <div class="step-card fade-up">
+      <div class="step-numeral">I</div>
+      <h3 class="step-title">Tell Cooksy what's in your kitchen</h3>
+      <p class="step-body">Type or speak items as you put them away. Cooksy figures out the category and expiry for you. No scanning, no setup, no friction.</p>
+    </div>
+    <div class="step-card fade-up delay-2">
+      <div class="step-numeral">II</div>
+      <h3 class="step-title">Cooksy watches the shelf, the recipes, and the clock</h3>
+      <p class="step-body">We track what's expiring, what you've cooked, and what's worth making tonight. The longer you use it, the smarter it gets.</p>
+    </div>
+    <div class="step-card fade-up delay-4">
+      <div class="step-numeral">III</div>
+      <h3 class="step-title">You cook. Cooksy adjusts.</h3>
+      <p class="step-body">Skip a recipe, swap an ingredient, log a meal — Cooksy learns from all of it. Your kitchen, on rails.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     SECTION 6 — BENEFITS
+     ══════════════════════════════════════════════════════════ -->
+<section id="benefits">
+  <div class="section-header">
+    <span class="eyebrow">Benefits</span>
+    <h2 class="section-heading fade-up">Two ways Cooksy quietly earns its keep.</h2>
+  </div>
+
+  <!-- Feature 1: text left, visual right -->
+  <div class="benefits-feature" style="max-width:1100px;margin:80px auto;">
+    <div class="slide-left">
+      <span class="eyebrow benefit-eyebrow">What to cook</span>
+      <h3 class="benefit-heading">Tonight's dinner, decided in seconds.</h3>
+      <p class="benefit-body">Cooksy looks at what's already in your kitchen and suggests meals you can actually make right now. Recipes ranked by how few things you're missing. The fewer "quick trips to the store," the better.</p>
+    </div>
+    <div class="benefit-visual slide-right">
+      <div class="recipe-mock">
+        <div class="recipe-mock-title">🍽 Tonight's suggestions</div>
+        <div class="recipe-mock-item">
+          <span>Pasta Primavera</span>
+          <span class="match-pill match-green">All in</span>
+        </div>
+        <div class="recipe-mock-item">
+          <span>Lemon Stir-fry</span>
+          <span class="match-pill match-yellow">+1 item</span>
+        </div>
+        <div class="recipe-mock-item">
+          <span>Chicken Soup</span>
+          <span class="match-pill match-red">+3 items</span>
+        </div>
+        <div class="recipe-mock-item">
+          <span>Veggie Omelette</span>
+          <span class="match-pill match-green">All in</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Feature 2: reversed -->
+  <div class="benefits-feature reversed" style="max-width:1100px;margin:80px auto;">
+    <div class="slide-right">
+      <span class="eyebrow benefit-eyebrow">Expiry alerts</span>
+      <h3 class="benefit-heading">Nothing wilts on Cooksy's watch.</h3>
+      <p class="benefit-body">Cooksy gently nudges you when something's about to expire — then suggests recipes that use exactly that item. Tomatoes turn into pasta. Bread becomes croutons. The guilt of forgetting? Gone.</p>
+    </div>
+    <div class="benefit-visual slide-left">
+      <div class="expiry-mock">
+        <div class="expiry-item">
+          <div class="expiry-dot" style="background:#E85D4F"></div>
+          <span class="expiry-text">Spinach</span>
+          <span class="expiry-days">Today</span>
+        </div>
+        <div class="expiry-item">
+          <div class="expiry-dot" style="background:#F4A340"></div>
+          <span class="expiry-text">Whole milk</span>
+          <span class="expiry-days">2 days</span>
+        </div>
+        <div class="expiry-item">
+          <div class="expiry-dot" style="background:#F2C744"></div>
+          <span class="expiry-text">Cheddar</span>
+          <span class="expiry-days">5 days</span>
+        </div>
+        <div class="expiry-item">
+          <div class="expiry-dot" style="background:#7BAE5C"></div>
+          <span class="expiry-text">Free-range eggs</span>
+          <span class="expiry-days">2 weeks</span>
+        </div>
+        <div class="expiry-item">
+          <div class="expiry-dot" style="background:#7BAE5C"></div>
+          <span class="expiry-text">Greek yogurt</span>
+          <span class="expiry-days">3 weeks</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     SECTION 7 — FEATURES (scroll-driven)
+     ══════════════════════════════════════════════════════════ -->
+<section id="features">
+  <div class="features-sticky" id="features-sticky">
+
+    <div class="features-left">
+      <div class="features-section-label">
+        <span class="eyebrow">Features</span>
+        <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3.5vw,48px);font-weight:500;color:var(--forest);line-height:1.15;margin-top:8px;">Built from the small ingredients<br>of an everyday kitchen.</h2>
+      </div>
+
+      <div class="feature-progress-bar">
+        <div class="feature-progress-fill" id="feature-progress-fill"></div>
+      </div>
+
+      <div class="feature-list-item active" data-feature="0">
+        <div class="feature-list-name">Meal Memory &amp; Calories</div>
+      </div>
+      <div class="feature-list-item" data-feature="1">
+        <div class="feature-list-name">Pantry Tracker</div>
+      </div>
+      <div class="feature-list-item" data-feature="2">
+        <div class="feature-list-name">Shopping Carts</div>
+      </div>
+      <div class="feature-list-item" data-feature="3">
+        <div class="feature-list-name">Restaurant Meals <span class="coming-soon-pill">Soon</span></div>
+      </div>
+    </div>
+
+    <div class="features-right">
+      <div class="feature-panel active" data-panel="0">
+        <div class="feature-panel-icon">📓</div>
+        <h3 class="feature-panel-heading">Remembers what you've cooked. Tracks every bite.</h3>
+        <p class="feature-panel-body">A quiet log of meals and calories. The longer you use it, the better the suggestions get.</p>
+      </div>
+      <div class="feature-panel" data-panel="1">
+        <div class="feature-panel-icon">🗄️</div>
+        <h3 class="feature-panel-heading">Your kitchen, always in view.</h3>
+        <p class="feature-panel-body">Every item, every shelf, every expiry — visible at a glance. Search, filter, organize.</p>
+      </div>
+      <div class="feature-panel" data-panel="2">
+        <div class="feature-panel-icon">🛒</div>
+        <h3 class="feature-panel-heading">One cart for groceries. One for the party.</h3>
+        <p class="feature-panel-body">Multiple shopping lists for different runs. So you don't forget the party stuff at the regular store.</p>
+      </div>
+      <div class="feature-panel" data-panel="3">
+        <div class="feature-panel-icon">📸</div>
+        <h3 class="feature-panel-heading">Snap the plate. Cooksy logs the rest.</h3>
+        <p class="feature-panel-body">Photo your dish at any restaurant. Cooksy identifies it, estimates calories, logs to your memory. Coming soon.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     SECTION 8 — BRAND TAGLINE
+     ══════════════════════════════════════════════════════════ -->
+<section id="brand-tagline">
+  <h2 class="tagline-headline">
+    <span class="tagline-word">Think</span>
+    <span class="tagline-word"> kitchen.</span>
+    <br>
+    <span class="tagline-word">Think</span>
+    <span class="tagline-word"> Cooksy.</span>
+  </h2>
+  <div class="crew-row">
+    <div class="crew-member">
+      <span class="crew-emoji">🥦</span>
+      <span class="crew-name">Basil</span>
+    </div>
+    <div class="crew-member">
+      <span class="crew-emoji">🍅</span>
+      <span class="crew-name">Roma</span>
+    </div>
+    <div class="crew-member">
+      <span class="crew-emoji">🥚</span>
+      <span class="crew-name">Yolk</span>
+    </div>
+    <div class="crew-member">
+      <span class="crew-emoji">🍞</span>
+      <span class="crew-name">Crumb</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     SECTION 9 — FAQ
+     ══════════════════════════════════════════════════════════ -->
+<section id="faq">
+  <div class="section-header">
+    <span class="eyebrow">Questions</span>
+    <h2 class="section-heading fade-up">Things people ask before joining.</h2>
+    <p class="section-subtext fade-up delay-1">Anything else, write to us — we'll get back faster than you'd expect.</p>
+  </div>
+
+  <div class="faq-list">
+
+    <div class="faq-item fade-up">
+      <button class="faq-btn" aria-expanded="false">
+        <div class="faq-btn-left">
+          <span class="faq-num">01</span>
+          <span class="faq-question">Is it really free?</span>
+        </div>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer" role="region">
+        <div class="faq-answer-inner">Right now, yes. First 200 households who join during beta get Cooksy free, forever.</div>
+      </div>
+    </div>
+
+    <div class="faq-item fade-up delay-1">
+      <button class="faq-btn" aria-expanded="false">
+        <div class="faq-btn-left">
+          <span class="faq-num">02</span>
+          <span class="faq-question">Do I have to scan my pantry to start?</span>
+        </div>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer" role="region">
+        <div class="faq-answer-inner">No scanning needed. Type or speak items as you put them away. Takes seconds.</div>
+      </div>
+    </div>
+
+    <div class="faq-item fade-up delay-2">
+      <button class="faq-btn" aria-expanded="false">
+        <div class="faq-btn-left">
+          <span class="faq-num">03</span>
+          <span class="faq-question">What if I forget to add something?</span>
+        </div>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer" role="region">
+        <div class="faq-answer-inner">That's fine. Cooksy still helps with whatever you DO add. Most people start small.</div>
+      </div>
+    </div>
+
+    <div class="faq-item fade-up delay-3">
+      <button class="faq-btn" aria-expanded="false">
+        <div class="faq-btn-left">
+          <span class="faq-num">04</span>
+          <span class="faq-question">Is my data safe?</span>
+        </div>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer" role="region">
+        <div class="faq-answer-inner">We don't sell your data. We don't share it. Your kitchen is yours.</div>
+      </div>
+    </div>
+
+    <div class="faq-item fade-up delay-4">
+      <button class="faq-btn" aria-expanded="false">
+        <div class="faq-btn-left">
+          <span class="faq-num">05</span>
+          <span class="faq-question">What if a recipe doesn't work for me?</span>
+        </div>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer" role="region">
+        <div class="faq-answer-inner">Skip it. Cooksy learns from what you ignore. Suggestions get better over time.</div>
+      </div>
+    </div>
+
+    <div class="faq-item fade-up delay-5">
+      <button class="faq-btn" aria-expanded="false">
+        <div class="faq-btn-left">
+          <span class="faq-num">06</span>
+          <span class="faq-question">When can I actually use it?</span>
+        </div>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer" role="region">
+        <div class="faq-answer-inner">Join the waitlist below. We let people in as spots open up — usually within a week or two.</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     SECTION 10 — WAITLIST
+     ══════════════════════════════════════════════════════════ -->
+<section id="waitlist">
+  <!-- food motifs -->
+  <span class="waitlist-food-motif" style="top:8%;left:4%;transform:rotate(-15deg)">🥦</span>
+  <span class="waitlist-food-motif" style="top:12%;right:5%;transform:rotate(12deg)">🍋</span>
+  <span class="waitlist-food-motif" style="bottom:18%;left:8%;transform:rotate(8deg)">🥕</span>
+  <span class="waitlist-food-motif" style="bottom:10%;right:6%;transform:rotate(-12deg)">🍅</span>
+  <span class="waitlist-food-motif" style="top:50%;left:2%;transform:rotate(5deg)">🍞</span>
+
+  <div class="waitlist-glow" aria-hidden="true"></div>
+
+  <div class="waitlist-card fade-up">
+    <div id="waitlist-form-section">
+      <p class="waitlist-label">Join the waitlist</p>
+      <h2 class="waitlist-heading">One less thing to figure out tonight.</h2>
+      <p class="waitlist-body">Drop your name and email. When a spot opens up, we'll send you in. Slow and steady — we're growing this kitchen by kitchen.</p>
+
+      <form class="waitlist-form" id="waitlist-form" novalidate>
+        <input type="text" class="form-input" name="name" placeholder="Your name" required autocomplete="name" />
+        <input type="email" class="form-input" name="email" placeholder="you@example.com" required autocomplete="email" />
+        <button type="submit" class="btn-primary btn-full" style="margin-top:4px">Save me a spot</button>
+      </form>
+
+      <div class="hype-line">
+        <span class="hype-dot"></span>
+        <span>436+ kitchens already waiting. Be the next.</span>
+      </div>
+      <p class="form-disclaimer">We don't spam. We barely email. 🐾</p>
+    </div>
+
+    <div class="form-success" id="form-success">
+      <div class="form-success-icon">🥦</div>
+      <h3>You're on the list.</h3>
+      <p>We'll reach out when your spot opens up. The kitchen's getting smarter.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     FOOTER
+     ══════════════════════════════════════════════════════════ -->
+<footer id="contact">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-name">Cooksy</div>
+      <div class="footer-brand-tagline">Think kitchen. Think Cooksy.</div>
+      <div class="footer-brand-sub">Built with care in Lexington, KY</div>
+    </div>
+    <div>
+      <div class="footer-col-title">Product</div>
+      <ul class="footer-col-links">
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#benefits">Benefits</a></li>
+        <li><a href="#features">Features</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Company</div>
+      <ul class="footer-col-links">
+        <li><a href="#">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="mailto:press@cooksy.app">Press</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Legal</div>
+      <ul class="footer-col-links">
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/terms.html">Terms</a></li>
+        <li><a href="/cookies.html">Cookies</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 Cooksy. Built with care.</span>
+    <div class="footer-social">
+      <!-- Instagram -->
+      <a href="#" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/>
+        </svg>
+      </a>
+      <!-- X / Twitter -->
+      <a href="#" aria-label="X">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.736l7.73-8.835L1.254 2.25H8.08l4.253 5.622 5.912-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
